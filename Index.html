@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danilo Santana Silva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/estilo.css" />
+  </head>
+  <body>
+    <div class="progress-line" id="progressLine"></div>
+
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#inicio" class="logo"
+          >Danilo Santana<span class="dot">.</span></a
+        >
+        <nav class="nav-links" id="navLinks">
+          <a href="#inicio" class="nav-link active-link" data-link>Início</a>
+          <a href="#sobre" class="nav-link" data-link>Sobre</a>
+          <a href="#habilidades" class="nav-link" data-link>Habilidades</a>
+          <a href="#projetos" class="nav-link" data-link>Projetos</a>
+          <a href="#contato" class="nav-link" data-link>Contato</a>
+        </nav>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="section hero">
+        <div class="hero-inner">
+          <p class="eyebrow reveal">Software engineer — Brasil</p>
+          <h1 class="hero-title reveal">
+            Olá, eu sou<br />
+            <span class="serif-italic">Danilo Santana.</span>
+          </h1>
+          <div class="hero-rule reveal"></div>
+          <div class="hero-footer reveal">
+            <p class="hero-text">
+              Pai de primeira viagem e estou começando minha jornada como
+              desenvolvedor. Apaixonado por tecnologia, e aficcionado na sua
+              capacidade de transformar vidas incluindo a sua e a minha, todos
+              os dias e construindo meu caminho olhando pro futuro.
+            </p>
+            <div class="hero-links">
+              <a href="#sobre" class="link-arrow" data-link
+                >Sobre mim <span class="arrow">→</span></a
+              >
+              <a href="#contato" class="link-muted" data-link>Contato</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section sobre">
+        <div class="section-inner sobre-grid">
+          <div class="sobre-main">
+            <p class="eyebrow reveal">Sobre mim</p>
+            <h2 class="section-title reveal">
+              Uma pessoa antes<br /><span class="serif-italic"
+                >de um currículo.</span
+              >
+            </h2>
+            <div class="sobre-text reveal">
+              <p>
+                Me chamo <strong>Danilo Sanatana Silva</strong>, tenho
+                <span class="fill">24</span> anos e sou de
+                <span class="fill">Salvador, Bahia</span>. Comecei a me
+                interessar por programação em
+                <span class="fill">2019</span> quando ingressei no curso de analise e desenvolvimento de sistemas pelo SENAI CIMATEC e achei fascinante abrir um terminal.
+              </p>
+              <p>
+                Atualmente estudo
+                <span class="fill">Engenharia de Software</span> e
+                dedico meu tempo livre a aprender, experimentar e construir
+                projetos próprios.
+              </p>
+              <p>
+                Não costumo estar fora da tela, mas também gosto de praticar
+                <span class="fill"> exercícios</span>,
+                <span class="fill">jogos competitivos</span> e de conversar sobre novas
+                <span class="fill">tecnologias e entretenimento</span>. Essas
+                coisas dizem um pouco sobre mim, mas não por completo.
+              </p>
+            </div>
+          </div>
+          <div class="sobre-traits">
+            <div class="trait reveal">
+              <h3>Curioso por natureza</h3>
+              <p>
+                Aprendo melhor quebrando coisas e entendendo o porquê. Gosto de
+                desafios que me forçam a sair da zona de conforto.
+              </p>
+            </div>
+            <div class="trait reveal">
+              <h3>Orientado a detalhes</h3>
+              <p>
+                Acredito que código bem escrito é tão importante quanto código
+                que funciona. Clareza e organização importam.
+              </p>
+            </div>
+            <div class="trait reveal">
+              <h3 class="accent">Colaborativo</h3>
+              <p>
+                Prefiro construir em conjunto. Aprendo com outras pessoas
+                e gosto de compartilhar conhecimento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="habilidades" class="section habilidades">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <h2 class="section-title-sm">Habilidades</h2>
+            <span class="section-tag">Em constante evolução</span>
+          </div>
+          <div class="hr-line reveal"></div>
+          <div class="hab-grid">
+            <div class="hab-col">
+              <p class="col-label reveal">Nível atual</p>
+              <ul class="skill-list">
+                <li class="skill reveal">
+                  <div class="skill-top">
+                    <span>HTML &amp; CSS</span
+                    ><span class="skill-pct">70%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-pct="70"></div>
+                  </div>
+                </li>
+                <li class="skill reveal">
+                  <div class="skill-top">
+                    <span>JavaScript</span><span class="skill-pct">50%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-pct="50"></div>
+                  </div>
+                </li>
+                <li class="skill reveal">
+                  <div class="skill-top">
+                    <span>Git &amp; GitHub</span
+                    ><span class="skill-pct">65%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-pct="65"></div>
+                  </div>
+                </li>
+                <li class="skill reveal">
+                  <div class="skill-top">
+                    <span>Java</span
+                    ><span class="skill-pct">50%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-pct="50"></div>
+                  </div>
+                </li>
+                <li class="skill reveal">
+                  <div class="skill-top">
+                    <span>SQL</span
+                    ><span class="skill-pct">75%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-pct="75"></div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="hab-col">
+              <p class="col-label reveal">Aprendendo agora</p>
+              <div class="learn-list">
+                <div class="learn-card reveal">
+                  <h4>Spring Boot</h4>
+                  <p>
+                    simplifica a criação de APIs, web apps e microsserviços com configuração automática.
+                  </p>
+                </div>
+                <div class="learn-card reveal">
+                  <h4>Node.js</h4>
+                  <p>
+                    Back-end e criação de pequenas APIs.
+                  </p>
+                </div>
+                <div class="learn-card reveal">
+                  <h4>Modelos de I.A</h4>
+                  <p>Automações, MCP, LLMs e outras capacidades.</p>
+                </div>
+                <div class="learn-card reveal">
+                  <h4>Deploy &amp; versionamento</h4>
+                  <p>Fluxos com Git, branches e publicação de projetos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="section projetos">
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <h2 class="section-title-sm">Projetos</h2>
+            <span class="section-tag">Em construção</span>
+          </div>
+          <div class="hr-line reveal"></div>
+
+          <ol class="project-list">
+            <li class="project-row reveal">
+              <span class="project-index">01</span>
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>Em desenvolvimento</h3>
+                  <span class="status status-progress">em andamento</span>
+                </div>
+                <p>
+                  Primeiro projeto pessoal em construção. Em breve por aqui.
+                </p>
+              </div>
+            </li>
+            <li class="project-row reveal">
+              <span class="project-index">02</span>
+              <div class="project-body">
+                <div class="project-heading">
+                  <h3>Próximo na fila</h3>
+                  <span class="status status-planned">...</span>
+                </div>
+                <p>Em breve.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="project-cta reveal">
+            <h3>Meta e objetivos.</h3>
+            <p>
+              Busco dominar minha primeira stack de tecnologia. <br> Trabalhar sendo FullStack para contribuir em projetos reais que mudam vidas reais e poder trabalhar em projetos pessoais.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section contato">
+        <div class="section-inner contato-grid">
+          <div class="contato-main">
+            <p class="eyebrow reveal">Contato</p>
+            <h2 class="section-title reveal">
+              Vamos<br /><span class="serif-italic">conversar?</span>
+            </h2>
+            <p class="contato-text reveal">
+              Aberto a oportunidades de estágio, freelas simples, mentorias e
+              troca de experiências. Não hesite em chamar.
+            </p>
+          </div>
+          <div class="contato-cards">
+            <button
+              class="contact-card reveal"
+              data-copy="danilosantana584@yahoo.com.br"
+              data-label="EMAIL"
+            >
+              <span class="cc-label">Email</span>
+              <span class="cc-value cc-orange"
+                >danilosantana584@yahoo.com.br</span
+              >
+              <span class="cc-icon">⧉</span>
+            </button>
+            <a href="https://github.com/Danilx0" target="_blank">
+            <button
+              class="contact-card reveal"
+              data-copy="@Danilx0"
+              data-label="GITHUB"
+            >
+              <span class="cc-label">GitHub</span>
+              <span class="cc-value">@Danilx0</span>
+              <span class="cc-icon">⧉</span>
+            </button></a>
+            <a href="https://www.linkedin.com/in/danilo-santana-4321891b1" target="_blank">
+            <button
+              class="contact-card reveal"
+              data-copy="https://www.linkedin.com/in/danilo-santana-4321891b1"
+              data-label="LINKEDIN"
+            >
+              <span class="cc-label">LinkedIn</span>
+              <span class="cc-value cc-blue">Danilo Santana</span>
+              <span class="cc-icon">⧉</span>
+            </button></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="section-inner footer-inner">
+        <span>© <span id="year"></span> — Danilo Santana Silva</span>
+        <span>Feito com HTML, CSS &amp; JavaScript</span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
