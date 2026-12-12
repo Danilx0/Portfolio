@@ -460,9 +460,6 @@ button {
   color: var(--ink);
   border-color: var(--ink);
 }
-.status-planned {
-  color: var(--ink-faint);
-}
 .project-body p {
   color: var(--ink-soft);
   max-width: 520px;
