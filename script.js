@@ -40,19 +40,40 @@ const revealObserver = new IntersectionObserver(
 )
 revealItems.forEach(item => revealObserver.observe(item))
 
-const skillFills = document.querySelectorAll('.skill-fill')
-const skillObserver = new IntersectionObserver(
-  entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.width = entry.target.dataset.pct + '%'
-        skillObserver.unobserve(entry.target)
-      }
+document.querySelectorAll('.gallery').forEach(gallery => {
+  const track = gallery.querySelector('.gallery-track')
+  const total = track.children.length
+  if (total < 2) return
+
+  const current = () => Math.round(track.scrollLeft / track.clientWidth)
+  const addArrow = (modifier, label, symbol, step) => {
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.className = 'gallery-arrow ' + modifier
+    button.setAttribute('aria-label', label)
+    button.textContent = symbol
+    button.addEventListener('click', () => {
+      track.scrollLeft = ((current() + step + total) % total) * track.clientWidth
     })
-  },
-  { threshold: 0.4 }
-)
-skillFills.forEach(fill => skillObserver.observe(fill))
+    gallery.append(button)
+  }
+  addArrow('gallery-prev', 'Imagem anterior', '‹', -1)
+  addArrow('gallery-next', 'Próxima imagem', '›', 1)
+
+  const dots = document.createElement('div')
+  dots.className = 'gallery-dots'
+  dots.setAttribute('aria-hidden', 'true')
+  for (let i = 0; i < total; i++) dots.append(document.createElement('span'))
+  gallery.append(dots)
+  const updateDots = () => {
+    const active = current()
+    Array.from(dots.children).forEach((dot, i) => {
+      dot.classList.toggle('active', i === active)
+    })
+  }
+  track.addEventListener('scroll', updateDots, { passive: true })
+  updateDots()
+})
 
 const sections = document.querySelectorAll('.section[id]')
 const navAnchors = document.querySelectorAll('.nav-link')
